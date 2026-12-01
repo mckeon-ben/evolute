@@ -167,11 +167,10 @@ def corner_box(ax, text, corner):
     Name a parameter in a box in one corner of a panel.
 
     A quantity that is one number for a whole panel goes here rather
-    than on an axis, which is left to the variable it plots. The box
-    is opaque rather than translucent, which EPS cannot store. Its
-    edge is drawn at the width of the frame and its gap from the
-    corner is set by the font size, both of which use_layout sets per
-    page and so are read here rather than stored.
+    than on an axis, which is left to the variable it plots. Its edge
+    is drawn at the width of the frame and its gap from the corner is
+    set by the font size, both of which use_layout sets per page and
+    so are read here rather than stored.
 
     Parameters
     ----------
