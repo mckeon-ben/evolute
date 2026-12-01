@@ -581,8 +581,8 @@ def plot(record, panels, filename, layout='default'):
     h_run = record['parameters']['energy_h']
     k = np.log2(h_run)
     h_text = f'2^{{{k:.0f}}}' if k == round(k) else f'{h_run:g}'
-    ax_e.set_xlabel('$t_n = n h$')
-    ax_e.set_ylabel(r'$|H(z_n) - H(z_0)| / |H(z_0)|$')
+    ax_e.set_xlabel('$t$')
+    ax_e.set_ylabel('Relative energy error')
     ax_e.set_ylim(bottom=FLOOR)
     ax_e.set_xlim(0.0, t[-1])
     corner_box(ax_e, rf'$h = {h_text}$', 'top left')
@@ -611,9 +611,9 @@ def plot(record, panels, filename, layout='default'):
     # Extra headroom for the guide labels.
     ax_c.margins(y=0.15)
     ax_c.set_xlabel('$h$')
-    ax_c.set_ylabel(r'$\|q_N - q(T)\|_2$' if record['reference']['state']
-                    else r'Estimated $\|q_N - q(T)\|_2$')
-    corner_box(ax_c, rf'$T = {record["parameters"]["T"]:.4g}$',
+    ax_c.set_ylabel('Position error' if record['reference']['state']
+                    else 'Estimated position error')
+    corner_box(ax_c, rf'$t = {record["parameters"]["T"]:.4g}$',
                'bottom left')
 
     # One legend under the stacked panels, where it covers no data.
