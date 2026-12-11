@@ -1,5 +1,9 @@
 # evolute
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25105539.svg)](
+https://doi.org/10.5281/zenodo.25105539
+)
+
 **E**nergy- and **VOLU**me-preserving **T**ime integration **E**ngine.
 
 `evolute` provides one-step integrators for Hamiltonian systems. Its

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: evolute
+version: 1.0.0
+date-released: 2026-12-11
+doi: 10.5281/zenodo.25105539
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25105539
+    description: Concept DOI (all versions)
+  - type: doi
+    value: 10.5281/zenodo.25105539
+    description: Version 1.0.0
+authors:
+  - family-names: McKeon
+    given-names: Ben
+    orcid: "https://orcid.org/0000-0001-7060-4852"
+repository-code: "https://github.com/mckeon-ben/evolute"
+license: MIT
