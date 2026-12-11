@@ -119,7 +119,7 @@ every step, as in the [quick start](#quick-start).
 
 | Method              | Class               | Orders  | Energy | Volume |
 | ------------------- | ------------------- | ------- | ------ | ------ |
-| Energy-volume split | `EnergyVolumeSplit` | 1, 2, 4 | exact  | exact  |
+| Energy–volume split | `EnergyVolumeSplit` | 1, 2, 4 | exact  | exact  |
 | Symplectic          | `Symplectic`        | 1, 2, 4 | no     | exact  |
 | Itoh–Abe            | `ItohAbe`           | 1, 2, 4 | exact  | no     |
 | McLachlan–Quispel   | `McLachlanQuispel`  | 1, 2, 4 | exact  | exact  |

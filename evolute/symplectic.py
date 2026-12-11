@@ -73,8 +73,9 @@ class Symplectic(PartitionedMethod):
         if order not in (1, 2, 4):
             raise ValueError(f'order must be 1, 2 or 4, got {order}')
         self.order = order
-        self.name = {1: 'Symplectic Euler', 2: 'Stormer-Verlet',
-                     4: 'Forest-Ruth'}[order]
+        self.name = {1: 'Symplectic Euler',
+                     2: 'Störmer–Verlet',
+                     4: 'Forest–Ruth'}[order]
         self.xtol = xtol
         self.maxiter = maxiter
 

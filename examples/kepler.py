@@ -36,21 +36,16 @@ T = 8.0
 
 # Each order has its own step counts; the finest is the yardstick, so
 # N counts are drawn at N - 1 step sizes.
-FIRST_ORDER_METHODS = {
-    'Symplectic Euler': Symplectic(order=1),
-    'Itoh–Abe': ItohAbe(order=1),
-    'Energy-volume split': EnergyVolumeSplit(order=1),
-}
-SECOND_ORDER_METHODS = {
-    'Störmer–Verlet': Symplectic(order=2),
-    'Symmetrized Itoh–Abe': ItohAbe(order=2),
-    'Symmetric energy-volume split': EnergyVolumeSplit(order=2),
-}
-FOURTH_ORDER_METHODS = {
-    'Forest–Ruth': Symplectic(order=4),
-    'Itoh–Abe triple jump': ItohAbe(order=4),
-    'Energy-volume split triple jump': EnergyVolumeSplit(order=4),
-}
+# Keyed by the method's own name, so no label is restated.
+FIRST_ORDER_METHODS = {m.name: m for m in (Symplectic(order=1),
+                                           ItohAbe(order=1),
+                                           EnergyVolumeSplit(order=1))}
+SECOND_ORDER_METHODS = {m.name: m for m in (Symplectic(order=2),
+                                            ItohAbe(order=2),
+                                            EnergyVolumeSplit(order=2))}
+FOURTH_ORDER_METHODS = {m.name: m for m in (Symplectic(order=4),
+                                            ItohAbe(order=4),
+                                            EnergyVolumeSplit(order=4))}
 
 # One entry per order: label, methods, step counts.
 FAMILIES = [

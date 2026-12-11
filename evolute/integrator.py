@@ -41,11 +41,8 @@ _RESIDUAL_MAX = 1e-10
 '''
 Largest residual a step may be left with.
 
-Just under the residual the explicit Euler predictor leaves unaided,
-which is 1.15e-10 at the finest step these methods are run at, so a
-step that was never solved cannot pass. A solved step lands six orders
-below it, on the round-off floor of the residual itself, which is the
-round-off of z1 - z0 and so of order eps |z0| whatever the step.
+Just under the 1.15e-10 the explicit Euler predictor leaves at the
+finest step in use, so a step that was never solved cannot pass.
 '''
 
 

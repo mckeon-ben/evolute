@@ -155,8 +155,9 @@ class ItohAbe(DiscreteGradientMethod):
                 'reverse must be False unless order is 1, '
                 f'got order {order}')
         self.order = order
-        self.name = {1: 'Itoh-Abe', 2: 'Symmetrized Itoh-Abe',
-                     4: 'Itoh-Abe triple jump'}[order]
+        self.name = {1: 'Itoh–Abe',
+                     2: 'Symmetrized Itoh–Abe',
+                     4: 'Itoh–Abe triple jump'}[order]
         self.reverse = reverse
         super().__init__(**kwargs)
 

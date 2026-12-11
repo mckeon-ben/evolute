@@ -78,9 +78,9 @@ class EnergyVolumeSplit(OneStepMethod):
         if order not in (1, 2, 4):
             raise ValueError(f'order must be 1, 2 or 4, got {order}')
         self.order = order
-        self.name = {1: 'Energy-volume split',
-                     2: 'Symmetric energy-volume split',
-                     4: 'Energy-volume split triple jump'}[order]
+        self.name = {1: 'Energy–volume split',
+                     2: 'Symmetric energy–volume split',
+                     4: 'Energy–volume split triple jump'}[order]
         self.xtol = xtol
         self.maxiter = maxiter
 
@@ -225,8 +225,7 @@ class EnergyVolumeSplit(OneStepMethod):
         '''
         return 2.0 * (E - system.V(q) - system.T(q, pr))
 
-    @classmethod
-    def _rho(cls, system, E, q, pr):
+    def _rho(self, system, E, q, pr):
         '''
         Recover rho = sqrt(p1^2 + p2^2) from the energy.
 
@@ -251,12 +250,11 @@ class EnergyVolumeSplit(OneStepMethod):
         ValueError
             If E - V - T <= 0, the singular set p1 = p2 = 0.
         '''
-        r2 = cls._r2(system, E, q, pr)
+        r2 = self._r2(system, E, q, pr)
         if r2 <= 0.0:
             raise ValueError(
-                'Energy-volume split reached the singular set '
-                'p1 = p2 = 0'
-            )
+                f'{self.name} reached the singular set '
+                f'p1 = p2 = 0')
         return np.sqrt(r2)
 
     def _solve(self, fun, x0):

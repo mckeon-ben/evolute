@@ -99,9 +99,9 @@ class McLachlanQuispel(OneStepMethod):
             raise ValueError(f'order must be 1, 2 or 4, got {order}')
         self.order = order
         self.name = name or {
-            1: 'McLachlan-Quispel',
-            2: 'Symmetric McLachlan-Quispel',
-            4: 'McLachlan-Quispel triple jump',
+            1: 'McLachlan–Quispel',
+            2: 'Symmetric McLachlan–Quispel',
+            4: 'McLachlan–Quispel triple jump',
         }[order]
         self._cached_z = None
         self._cached_x = None
